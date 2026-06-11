@@ -1,0 +1,57 @@
+.text-warning-custom {
+  color: #ffcc00 !important;
+}
+
+.custom-heading-line {
+  width: 60px;
+  height: 3px;
+  background-color: #ffcc00;
+  border-radius: 2px;
+}
+
+.light-project-card {
+  background-color: #f8f9fa !important;
+  border: 1px solid #e0e0e0 !important; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+.light-project-card:hover {
+  transform: translateY(-8px);
+  border-color: #ffcc00 !important; 
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+.project-title-custom {
+  font-size: 1.25rem;
+  letter-spacing: 0.3px;
+}
+.project-desc-custom {
+  color: #555555 !important;
+  line-height: 1.6 !important;
+}
+
+.project-tech-badge-custom {
+  background-color: #fff9db !important; 
+  color: #333333 !important; 
+  border: 1px solid #ffe066 !important;
+  padding: 5px 12px !important;
+  border-radius: 8px !important; 
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  display: inline-block;
+}
+.custom-github-btn {
+  background-color: #212529 !important; 
+  color: #ffcc00 !important; 
+  border: none !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+  font-size: 0.9rem !important;
+}
+
+.custom-github-btn:hover {
+  background-color: #1a1918 !important; 
+  color: #efefef !important; 
+  box-shadow: 0 4px 12px rgba(255, 204, 0, 0.3);
+}

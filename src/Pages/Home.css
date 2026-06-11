@@ -1,0 +1,24 @@
+
+.home-lead-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.home-action-btn {
+  background-color: #212529 !important;
+  color: #ffc107 !important; 
+  border: 2px solid #ffc107 !important;
+}
+
+.home-action-btn:hover {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+.home-profile-img {
+  max-width: 300px;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border: 4px solid #212529 !important; 
+}
