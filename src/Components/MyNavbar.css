@@ -1,0 +1,36 @@
+.custom-navbar {
+  background-color: #212529 !important; 
+}
+
+.navbar-brand-logo {
+  color: #ffc107 !important; 
+  transition: opacity 0.2s ease-in-out;
+}
+
+.navbar-brand-logo:hover {
+  opacity: 0.9;
+}
+.nav-link-item {
+  color: #ffffff !important; 
+  font-size: 1.25rem; 
+  font-weight: 600; 
+  margin-left: 1rem;
+  margin-right: 1rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  transition: color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+  border-bottom: 2px solid transparent; 
+}
+
+.nav-link-item:hover {
+  color: #ffc107 !important; 
+}
+.active-nav-link {
+  color: #ffc107 !important; 
+  border-bottom: 2px solid #ffc107 !important;
+}
+
+
+.navbar-toggler-icon-custom {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
